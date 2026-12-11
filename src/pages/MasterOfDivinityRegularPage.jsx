@@ -18,20 +18,18 @@ export default function MasterOfDivinityRegularPage() {
             <div className="kingster-content-area kingster-item-pdlr kingster-sidebar-style-none clearfix">
               <p>
                 <span style={{ fontSize: '14pt', color: '#0000ff' }}>
-                  Master of Divinity (Regular) – 3 ½ years
-                </span>
-              </p>
-              <p>
-                <span style={{ color: '#ff0000' }}>
-                  <strong>Target Group</strong>
+                  <strong>GLOBAL ONLINE: Master of Divinity (M.Div.) – Prospectus 2026–2027</strong>
                 </span>
               </p>
               <p>
                 <span style={{ color: '#000000' }}>
-                  Pastors, missionaries, evangelists, professionals any Christian workers, laity and
-                  working people interested in theological studies.
+                  The Master of Divinity is a non-residential professional program in Christian
+                  Ministry. It is designed to enhance the professional competency of pastors and
+                  other Christian workers engaged in diverse forms of Christian ministry through an
+                  integrated process of study and theological reflection.
                 </span>
               </p>
+
               <p>
                 <span style={{ color: '#ff0000' }}>
                   <strong>Entry requirements:</strong>
@@ -39,12 +37,13 @@ export default function MasterOfDivinityRegularPage() {
               </p>
               <p>
                 <span style={{ color: '#000000' }}>
-                  Any degree from a recognized university or its equivalent or mature candidates
-                  with a minimum of 10 years ministry experience with +2 or its equivalent. Mature
+                  Any degree from a recognized university or its equivalent, or mature candidates
+                  with a minimum of 10 years of ministry experience with +2 or its equivalent. Mature
                   candidates (above the age of 30) should write three qualifying exams to prove
                   their competency to do M. Div.
                 </span>
               </p>
+
               <p>
                 <span style={{ color: '#ff0000' }}>
                   <strong>Academic Requirements</strong>
@@ -57,59 +56,54 @@ export default function MasterOfDivinityRegularPage() {
               </p>
               <p>
                 <span style={{ color: '#000000' }}>
-                  – A student after registration into the program will complete the 20 hours of
-                  lectures for each course. The lectures are recorded. Students can access at their
-                  own free time.
+                  – A student, after registration into the program, will complete the 30 hours of
+                  lectures for each course. The lectures are recorded. Students can access it at
+                  their own convenience.
                 </span>
               </p>
               <p>
                 <span style={{ color: '#000000' }}>
-                  – For each lecture, there will be a follow up assignment and that need to be
+                  – For each lecture, there will be a follow-up assignment that needs to be
                   submitted.
                 </span>
               </p>
               <p>
                 <span style={{ color: '#000000' }}>
-                  – Syllabus, reading materials and assignments would be provided to the students as
-                  a follow up to do the course.
+                  – Syllabus, reading materials, and assignments will be provided to the students as
+                  a follow-up to complete the course.
                 </span>
               </p>
               <p>
                 <span style={{ color: '#000000' }}>
-                  – The total hour of study per subject is 120 for M. Div. and 90 for B. Th. The
-                  course would include reading, writing papers, assignments and each subject will
-                  have some ministry components.
+                  – The total hours of study per subject are 120 for M. Div. The course would
+                  include reading, writing papers, assignments, and each subject will have some
+                  ministry components.
                 </span>
               </p>
               <p>
                 <span style={{ color: '#000000' }}>
-                  – The exam will be Open Book Exam pattern. Those who fail to acquire 40 percent
-                  (pass) will have to retake the exam. Those who fail in retake must redo the course.
+                  – Each student should find/be assigned a mentor (living nearby) with an M.Div.
+                  qualification (if possible, M.Th.) to discuss the subject matters and
+                  ministry/spiritual formation. A qualified and experienced pastor would be more
+                  than sufficient with the needed theological qualifications.
                 </span>
               </p>
               <p>
                 <span style={{ color: '#000000' }}>
-                  – Each student should find a mentor (living nearby) with M.Div. qualification (if
-                  possible M.Th.) to discuss the subject matters and ministry/spiritual formation. A
-                  qualified and experienced pastor would be more than sufficient with needed
-                  theological qualification.
+                  – The student should complete all the course requirements, such as assignments,
+                  field reports, and exams, to complete the course.
                 </span>
               </p>
+
               <p>
-                <span style={{ color: '#000000' }}>
-                  – Student should complete all the course requirements such as assignments, field
-                  reports and exams to complete the course.
-                </span>
-              </p>
-              <p>
-                <span style={{ color: '#ff0000' }}>
+                <span style={{ fontSize: '14pt', color: '#0000ff' }}>
                   <strong>Admission Process</strong>
                 </span>
               </p>
               <p>
                 <span style={{ color: '#000000' }}>
-                  <strong>COTRTS-GO accepts</strong> students of all race, color, nationality, ethnic
-                  origin, gender, denomination and status without any discrimination.
+                  <strong>COTRTS-GO accepts</strong> students of all races, colors, nationalities,
+                  ethnic origins, genders, denominations, and statuses without any discrimination.
                 </span>
                 <br />
                 <span style={{ color: '#000000' }}>
@@ -117,117 +111,54 @@ export default function MasterOfDivinityRegularPage() {
                 </span>
                 <br />
                 <span style={{ color: '#000000' }}>
-                  ● The applicant must be a born again and baptized Christian and a member in good
-                  standing with his/her church with a commitment to discipleship.
+                  ● The applicant must be a born-again and baptized Christian and a member in good
+                  standing with their church, with a commitment to discipleship.
                 </span>
                 <br />
                 <span style={{ color: '#000000' }}>
-                  ● The applicant feel the call to God’s service wherever they are placed in the
-                  full time ministry or secular/market place.
+                  ● The applicant feels the call to God&apos;s service wherever they are placed in
+                  the full-time ministry or secular/marketplace.
                 </span>
                 <br />
                 <span style={{ color: '#000000' }}>
-                  ● The candidate must be able to do his/her studies in the English.
-                </span>
-                <br />
-                <span style={{ color: '#000000' }}>Documents Required for Admission</span>
-                <br />
-                <span style={{ color: '#000000' }}>
-                  The duly filled application must be uploaded along with the followings:
-                </span>
-                <br />
-                <span style={{ color: '#000000' }}>
-                  ● Self – attested copies of all academic records.
-                </span>
-                <br />
-                <span style={{ color: '#000000' }}>
-                  ● A one full-page (A4 size) testimony in English, in candidates own handwriting.
-                </span>
-                <br />
-                <span style={{ color: '#000000' }}>● Financial undertaking form.</span>
-                <br />
-                <span style={{ color: '#000000' }}>Admission of Transfer Students</span>
-                <br />
-                <span style={{ color: '#000000' }}>
-                  Following criteria will be observed in admitting transfer students:
-                </span>
-                <br />
-                <span style={{ color: '#000000' }}>
-                  ● Required academic qualifications pertaining to the course applied.
-                </span>
-                <br />
-                <span style={{ color: '#000000' }}>
-                  ● Official transcript of the academic performance from the previous institution.
-                </span>
-                <br />
-                <span style={{ color: '#000000' }}>
-                  ● Recommendation, and Confidential reports, from the Pastor of the local church.
-                </span>
-                <br />
-                <span style={{ color: '#000000' }}>
-                  ● A special character certificate and “No Objection Certificate” from the head of
-                  the institution last studied.
+                  ● The candidate must be able to do their studies in English.
                 </span>
               </p>
-              <p>
-                <span style={{ fontSize: '14pt', color: '#0000ff' }}>Admission Process</span>
-              </p>
-              <p>
-                <span style={{ color: '#000000' }}>
-                  <strong>COTRTS-GO accepts</strong> students of all race, color, nationality, ethnic
-                  origin, gender, denomination and status without any discrimination.
-                </span>
-                <br />
-                <span style={{ color: '#000000' }}>
-                  In keeping with the above philosophy, we give due regard to the following:
-                </span>
-                <br />
-                <span style={{ color: '#000000' }}>
-                  ● The applicant must be a born again and baptized Christian and a member in good
-                  standing with his/her church with a commitment to discipleship.
-                </span>
-                <br />
-                <span style={{ color: '#000000' }}>
-                  ● The applicant feel the call to God’s service wherever they are placed in the
-                  full time ministry or secular/market place.
-                </span>
-                <br />
-                <span style={{ color: '#000000' }}>
-                  ● The candidate must be able to do his/her studies in the English.
-                </span>
-              </p>
+
               <p>
                 <span style={{ color: '#0000ff', fontSize: '14pt' }}>
-                  Documents Required for Admission
+                  <strong>Documents Required for Admission</strong>
                 </span>
               </p>
               <p>
                 <span style={{ color: '#000000' }}>
-                  The duly filled application must be uploaded along with the followings:
+                  The duly filled application must be uploaded along with the following:
                 </span>
                 <br />
                 <span style={{ color: '#000000' }}>
-                  ● Self – attested copies of all academic records.
+                  ● Self-attested copies of all academic records.
                 </span>
                 <br />
                 <span style={{ color: '#000000' }}>
-                  ● A one full-page (A4 size) testimony in English, in candidates own handwriting.
+                  ● A one full-page (A4 size) testimony in English, in the candidate&apos;s own
+                  handwriting.
                 </span>
                 <br />
                 <span style={{ color: '#000000' }}>● Financial undertaking form.</span>
               </p>
+
               <p>
                 <span style={{ fontSize: '14pt', color: '#0000ff' }}>
-                  Admission of Transfer Students
+                  <strong>Admission of Transfer Students</strong>
                 </span>
               </p>
               <p>
                 <span style={{ color: '#000000' }}>
-                  Following criteria will be observed in admitting transfer students:
+                  The following criteria will be observed in admitting transfer students:
                 </span>
                 <br />
                 <span style={{ color: '#000000' }}>
-                  ● Required academic qualifications pertaining to the course applied.
+                  ● Required academic qualifications for the course applied.
                 </span>
                 <br />
                 <span style={{ color: '#000000' }}>
@@ -239,10 +170,27 @@ export default function MasterOfDivinityRegularPage() {
                 </span>
                 <br />
                 <span style={{ color: '#000000' }}>
-                  ● A special character certificate and “No Objection Certificate” from the head of
-                  the institution last studied.
+                  ● A special character certificate and &ldquo;No Objection Certificate&rdquo; from
+                  the head of the institution last studied.
                 </span>
               </p>
+
+              <p>
+                <span style={{ color: '#ff0000' }}>
+                  <strong>Fee Structure (for India)</strong>
+                </span>
+              </p>
+              <p>
+                <span style={{ color: '#000000' }}>
+                  Fee for one subject is Rs. 6000/= (There are no other additional fees)
+                </span>
+                <br />
+                <span style={{ color: '#000000' }}>
+                  In an academic year, a student can complete 10 subjects. Yearly fee is
+                  Rs.60,000/=
+                </span>
+              </p>
+
               <p>
                 <span style={{ color: '#ff0000' }}>
                   <strong>Uniqueness</strong>
@@ -250,28 +198,56 @@ export default function MasterOfDivinityRegularPage() {
               </p>
               <p>
                 <span style={{ color: '#000000' }}>
-                  – This program is to encourage pastors, professionals, Christian workers and
-                  interested laities by equipping them with a substantiate, academic as well as
-                  mission-oriented courses so that it will help them to engage within the Indian
+                  – This program is to encourage pastors, professionals, Christian workers, and
+                  interested laities by equipping them with substantive, academic, as well as
+                  mission-oriented courses, so that it will help them to engage within the Indian
                   Church more effectively.
                 </span>
                 <br />
                 <span style={{ color: '#000000' }}>
-                  – This is not a correspondence course, rather equivalent to regular, recognized,
-                  and academic degrees.
+                  – This is not a correspondence course, but rather equivalent to regular,
+                  recognized, and academic degrees.
                 </span>
                 <br />
                 <span style={{ color: '#000000' }}>
                   – Students will be provided with a compendium (compiled materials from books and
-                  articles) and textbooks for each subject that can be downloaded from COTRTS- GO
-                  web site
+                  articles) and textbooks for each subject that can be downloaded from the
+                  COTRTS-GO website.
                 </span>
                 <br />
                 <span style={{ color: '#000000' }}>
                   – Academic activities and the courses are inbuilt with special emphasis on
-                  Spiritual formation, ministry skill development, practical dimension and mission
+                  Spiritual formation, ministry skill development, practical dimension, and mission
                   focus.
                 </span>
+              </p>
+
+              <p>
+                <span style={{ color: '#0000ff' }}>
+                  <strong>Direction for Application</strong>
+                </span>
+                <br />
+                <span style={{ color: '#000000' }}>
+                  • Apply online at www.cotrseminary.com with supporting documents
+                </span>
+                <br />
+                <span style={{ color: '#000000' }}>
+                  • Wait for a reply and instructions regarding the interview and examination
+                </span>
+              </p>
+
+              <p>
+                <span style={{ color: '#ff0000' }}>
+                  <strong>Contact and Address</strong>
+                </span>
+                <br />
+                <span style={{ color: '#000000' }}>• Website: www.cotrseminary.com</span>
+                <br />
+                <span style={{ color: '#000000' }}>• Email Inquiry 1: dean@cotrseminary.com</span>
+                <br />
+                <span style={{ color: '#000000' }}>• E-mail Inquiry 2: deancotrgo@gmail.com</span>
+                <br />
+                <span style={{ color: '#000000' }}>• Mobile: 8149724616 / 9443887229</span>
               </p>
             </div>
           </div>

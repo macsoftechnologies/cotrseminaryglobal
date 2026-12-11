@@ -5,9 +5,8 @@ import usePageTitle from '../hooks/usePageTitle';
 
 const COURSES_LIST = [
   'Master of Arts (Theology)',
+  'M. Div(Upgrader)',
   'Master of Divinity (M.Div.)',
-  'M.Th (CH)',
-  'MTh (Mission)',
   'D.Min',
 ];
 
@@ -38,7 +37,7 @@ export default function ApplyOnlinePage() {
               left: 0,
               right: 0,
               bottom: 0,
-              background: 'rgba(0,0,0,0.5)',
+              background: 'rgba(0,0,0,0.25)',
             }}
           ></div>
           <div className="container" style={{ position: 'relative', zIndex: 2 }}>

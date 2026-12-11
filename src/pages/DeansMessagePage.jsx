@@ -54,7 +54,7 @@ export default function DeansMessagePage() {
                 <br />
                 <span style={{ color: '#000000' }}>
                   Global Online department of the Seminary offers MA. M.Div. and D.Min. and will soon offer
-                  M.Th. (in Church History and Missiology). Looking forward to welcoming you to the Church on
+                  M.Th. (in Church History, Missiology, Old Testament and Religion & Phylosophy) for students living in India. Looking forward to welcoming you to the Church on
                   The Rock Theological Seminary Global Online training program.
                 </span>
               </p>

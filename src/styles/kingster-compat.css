@@ -36,7 +36,7 @@
 }
 
 .kingster-content-area strong {
-  color: #111111;
+  color: inherit;
 }
 
 .kingster-content-area ul,
@@ -195,7 +195,7 @@
   left: 0;
   right: 0;
   bottom: 0;
-  background: rgba(10, 25, 48, 0.5);
+  background: rgba(10, 25, 48, 0.25);
   pointer-events: none;
 }
 

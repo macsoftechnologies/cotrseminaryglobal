@@ -15,11 +15,11 @@ export default function PresidentWelcomeLetterPage() {
               <p>
                 <img
                   className="wp-image-7250 alignleft"
-                  src="/assets/images/Jameson_Mugshot-copy-251x300.jpg"
+                  src="/assets/images/Jameson_Mugshot-copy-251x300.jpeg"
                   alt="Rev. Jameson Titus"
                   width="140"
                   height="167"
-                  srcSet="/assets/images/Jameson_Mugshot-copy-251x300.jpg 251w, /assets/images/Jameson_Mugshot-copy-858x1024.jpg 858w, /assets/images/Jameson_Mugshot-copy-768x917.jpg 768w, /assets/images/Jameson_Mugshot-copy-1287x1536.jpg 1287w, /assets/images/Jameson_Mugshot-copy.jpg 1398w"
+                  srcSet="/assets/images/Jameson_Mugshot-copy-251x300.jpeg 251w, /assets/images/Jameson_Mugshot-copy-858x1024.jpg 858w, /assets/images/Jameson_Mugshot-copy-768x917.jpg 768w, /assets/images/Jameson_Mugshot-copy-1287x1536.jpg 1287w, /assets/images/Jameson_Mugshot-copy.jpg 1398w"
                   sizes="(max-width: 140px) 100vw, 140px"
                 />
               </p>

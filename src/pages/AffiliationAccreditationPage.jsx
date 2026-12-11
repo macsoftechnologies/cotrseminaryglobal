@@ -1,4 +1,5 @@
 import usePageTitle from '../hooks/usePageTitle';
+import affiliateImage from '../assets/affiliateimage.jpg';
 
 export default function AffiliationAccreditationPage() {
   usePageTitle('Affiliation & Accreditation – COTR Seminary');
@@ -10,11 +11,14 @@ export default function AffiliationAccreditationPage() {
         <div
           className="kingster-page-title-wrap kingster-style-custom kingster-center-align"
           style={{
-            backgroundImage: "url('/assets/images/about-us-banner.png')",
+            backgroundImage: `url(${affiliateImage})`,
             padding: '90px 0 80px 0',
           }}
         >
-          <div className="kingster-page-title-overlay"></div>
+          <div
+            className="kingster-page-title-overlay"
+            style={{ background: 'rgba(10, 25, 48, 0.25)' }}
+          ></div>
           <div className="kingster-page-title-container container" style={{ position: 'relative', zIndex: 2 }}>
             <h1
               className="kingster-page-title"
@@ -26,6 +30,7 @@ export default function AffiliationAccreditationPage() {
                 letterSpacing: '1px',
                 margin: 0,
                 textTransform: 'uppercase',
+                textShadow: '0 2px 8px rgba(0, 0, 0, 0.45)',
               }}
             >
               AFFILIATION &amp; ACCRIDIATION
@@ -102,18 +107,18 @@ export default function AffiliationAccreditationPage() {
                 }}
               >
                 <li>
-                  ● To give biblical and theological exposure and knowledge to both clergy and laity to be a
+                  To give biblical and theological exposure and knowledge to both clergy and laity to be a
                   better witness both in the Church/Mission context and in the market/public space.
                 </li>
                 <li>
-                  ● To prepare lay people to be assistants to the full time Christian workers and in the
+                  To prepare lay people to be assistants to the full time Christian workers and in the
                   ministry of the Church, Christian institutions, and Christian organizations.
                 </li>
                 <li>
-                  ● To prepare/equip the target group in the knowledge of Holy Scriptures in applying them
+                  To prepare/equip the target group in the knowledge of Holy Scriptures in applying them
                   more relevantly in the contemporary context.
                 </li>
-                <li>● To educate the target group to serve both the church and the society.</li>
+                <li>To educate the target group to serve both the church and the society.</li>
               </ul>
 
               <div
@@ -133,9 +138,8 @@ export default function AffiliationAccreditationPage() {
                     fontWeight: 600,
                   }}
                 >
-                  Master of Divinity (M.Div.). program is accredited by the Asia Theological Association
-                  (ATA), and the Master of Theology (M.Th.) in Hybrid Model for Missiology and Church
-                  History and Doctor of Ministry (D.Min.) programs are in the process of accreditation.
+                  Master of Arts (M. A.) and Master of Divinity (M.Div.). program is accredited by the Asia Theological Association
+                  (ATA) and Doctor of Ministry (D.Min.) programs are in the process of accreditation.
                 </p>
               </div>
             </div>

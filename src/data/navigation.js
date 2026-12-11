@@ -37,8 +37,6 @@ export const NAV_ITEMS = [
       { label: 'MASTER OF ARTS', mobileLabel: 'Master of Arts', to: '/master-of-arts' },
       { label: 'MASTER OF DIVINITY (Regular)', mobileLabel: 'Master of Divinity (Regular)', to: '/master-of-divinity-regular' },
       { label: 'MASTER OF DIVINITY (B.Th. Upgraders)', mobileLabel: 'Master of Divinity (B.Th. Upgraders)', to: '/master-of-divinity-b-th-upgraders' },
-      { label: 'M. TH. OLD TESTAMENT', mobileLabel: 'M.Th. Old Testament', to: '/m-th-old-testament' },
-      { label: 'M.Th. MISSIOLOGY & CHURCH HISTORY (Hybrid Model)', mobileLabel: 'M.Th. Missiology & Church History', to: '/m-th-missiology-church-history-hybrid-model' },
       { label: 'DOCTOR OF MINISTRY', mobileLabel: 'Doctor of Ministry', to: '/doctor-of-ministry' },
       { label: 'FEE STRUCTURE', mobileLabel: 'Fee Structure', to: '/fee-structure' },
     ],

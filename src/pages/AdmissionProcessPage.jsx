@@ -27,7 +27,7 @@ export default function AdmissionProcessPage() {
               left: 0,
               right: 0,
               bottom: 0,
-              background: 'rgba(0,0,0,0.5)',
+              background: 'rgba(0,0,0,0.25)',
             }}
           ></div>
           <div className="container" style={{ position: 'relative', zIndex: 2 }}>
@@ -108,14 +108,14 @@ export default function AdmissionProcessPage() {
                 }}
               >
                 <li>
-                  ● The applicant must be a born again and baptized Christian and a member in good
+                  The applicant must be a born again and baptized Christian and a member in good
                   standing with his/her church with a commitment to discipleship.
                 </li>
                 <li>
-                  ● The applicant feel the call to God’s service wherever they are placed in the
+                  The applicant feel the call to God’s service wherever they are placed in the
                   full time ministry or secular/market place.
                 </li>
-                <li>● The candidate must be able to do his/her studies in the English.</li>
+                <li>The candidate must be able to do his/her studies in the English.</li>
               </ul>
 
               <h3
@@ -147,11 +147,11 @@ export default function AdmissionProcessPage() {
                   marginBottom: '30px',
                 }}
               >
-                <li>● Self – attested copies of all academic records.</li>
+                <li>Self – attested copies of all academic records.</li>
                 <li>
-                  ● A one full-page (A4 size) testimony in English, in candidates own handwriting.
+                  A one full-page (A4 size) testimony in English, in candidates own handwriting.
                 </li>
-                <li>● Financial undertaking form.</li>
+                <li>Financial undertaking form.</li>
               </ul>
 
               <h3
@@ -183,11 +183,11 @@ export default function AdmissionProcessPage() {
                   marginBottom: '40px',
                 }}
               >
-                <li>● Required academic qualifications pertaining to the course applied.</li>
-                <li>● Official transcript of the academic performance from the previous institution.</li>
-                <li>● Recommendation, and Confidential reports, from the Pastor of the local church.</li>
+                <li>Required academic qualifications pertaining to the course applied.</li>
+                <li>Official transcript of the academic performance from the previous institution.</li>
+                <li>Recommendation, and Confidential reports, from the Pastor of the local church.</li>
                 <li>
-                  ● A special character certificate and “No Objection Certificate” from the head of
+                  A special character certificate and “No Objection Certificate” from the head of
                   the institution last studied.
                 </li>
               </ul>

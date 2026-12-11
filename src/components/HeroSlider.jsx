@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 const SLIDES = [
   {
     id: 'slide-1',
-    backgroundImage: '/assets/images/COTR-Seminary--scaled.jpg',
+    backgroundImage: '/assets/images/COTR-Seminary--scaled.jpeg',
     content: (
       <div className="hero-slide-content">
         <h1
@@ -18,7 +18,7 @@ const SLIDES = [
             textShadow: '0 2px 10px rgba(0,0,0,0.5)',
           }}
         >
-          APPLY NOW FOR 2026 AT <br />
+          APPLY NOW FOR 2027 AT <br />
           <span style={{ color: '#2bc3ff' }}>COTR GO</span>
         </h1>
         <div
@@ -31,7 +31,7 @@ const SLIDES = [
             marginBottom: '25px',
           }}
         >
-          | M.th. | MA | D.Min
+          | M. A | M. Div | D. Min
         </div>
         <div className="hero-actions">
           <Link

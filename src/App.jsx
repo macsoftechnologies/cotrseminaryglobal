@@ -17,8 +17,6 @@ import CoursesGoPage from './pages/CoursesGoPage';
 import MasterOfArtsPage from './pages/MasterOfArtsPage';
 import MasterOfDivinityRegularPage from './pages/MasterOfDivinityRegularPage';
 import MasterOfDivinityUpgradersPage from './pages/MasterOfDivinityUpgradersPage';
-import MThOldTestamentPage from './pages/MThOldTestamentPage';
-import MThMissiologyChurchHistoryPage from './pages/MThMissiologyChurchHistoryPage';
 import DoctorOfMinistryPage from './pages/DoctorOfMinistryPage';
 import FeeStructurePage from './pages/FeeStructurePage';
 import WelcomeCenterPage from './pages/WelcomeCenterPage';
@@ -62,10 +60,6 @@ const ROUTES = [
   { path: '/master-of-divinity-regular.html', element: <Navigate to="/master-of-divinity-regular" replace /> },
   { path: '/master-of-divinity-b-th-upgraders', element: <MasterOfDivinityUpgradersPage /> },
   { path: '/master-of-divinity-b-th-upgraders.html', element: <Navigate to="/master-of-divinity-b-th-upgraders" replace /> },
-  { path: '/m-th-old-testament', element: <MThOldTestamentPage /> },
-  { path: '/m-th-old-testament.html', element: <Navigate to="/m-th-old-testament" replace /> },
-  { path: '/m-th-missiology-church-history-hybrid-model', element: <MThMissiologyChurchHistoryPage /> },
-  { path: '/m-th-missiology-church-history-hybrid-model.html', element: <Navigate to="/m-th-missiology-church-history-hybrid-model" replace /> },
   { path: '/doctor-of-ministry', element: <DoctorOfMinistryPage /> },
   { path: '/doctor-of-ministry.html', element: <Navigate to="/doctor-of-ministry" replace /> },
   { path: '/fee-structure', element: <FeeStructurePage /> },
