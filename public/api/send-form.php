@@ -29,7 +29,7 @@ $config = array_merge([
     'max_total_bytes'=> 25 * 1024 * 1024, // 25 MB total attachments
 ], $externalConfig);
 
-if ($config['smtp_pass'] === '' || $config['smtp_pass'] === 'U%6#Kj39juDGdIos') {
+if ($config['smtp_pass'] === '') {
     http_response_code(500);
     echo json_encode([
         'ok' => false,
