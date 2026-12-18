@@ -187,6 +187,7 @@ $htmlBody = '<!DOCTYPE html><html><body style="font-family:Arial,Helvetica,sans-
 $boundaryMixed = '==MIXED_' . bin2hex(random_bytes(12));
 $headers = [
     'Date: ' . date('r'),
+    'Message-ID: <' . bin2hex(random_bytes(12)) . '@cotrglobalseminary.org>',
     'From: ' . encodeHeader($config['mail_from_name']) . ' <' . $config['mail_from'] . '>',
     'To: <' . $config['mail_to'] . '>',
     'Subject: ' . encodeHeader($subject),
