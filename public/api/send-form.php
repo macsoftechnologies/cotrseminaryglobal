@@ -21,7 +21,7 @@ $config = array_merge([
     'smtp_port'      => 465, // 465 for 'ssl', 587 for 'tls' (STARTTLS)
     'smtp_secure'    => 'ssl', // 'ssl' or 'tls'
     'smtp_user'      => 'info@cotrglobalseminary.org',
-    'smtp_pass'      => 'UPDATE_SMTP_PASSWORD_HERE',
+    'smtp_pass'      => 'U%6#Kj39juDGdIos',
     'mail_from'      => 'info@cotrglobalseminary.org',
     'mail_from_name' => 'COTR Global Seminary',
     'mail_to'        => 'drparititus@cotrglobalseminary.org',
@@ -29,7 +29,7 @@ $config = array_merge([
     'max_total_bytes'=> 25 * 1024 * 1024, // 25 MB total attachments
 ], $externalConfig);
 
-if ($config['smtp_pass'] === '' || $config['smtp_pass'] === 'UPDATE_SMTP_PASSWORD_HERE') {
+if ($config['smtp_pass'] === '' || $config['smtp_pass'] === 'U%6#Kj39juDGdIos') {
     http_response_code(500);
     echo json_encode([
         'ok' => false,
