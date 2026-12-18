@@ -142,8 +142,9 @@ try {
     exit;
 }
 
-// Build HTML email body
+// Build HTML & plain-text email body
 $rowsHtml = '';
+$rowsText = '';
 foreach ($fields as $key => $value) {
     if (is_array($value)) {
         $valueStr = implode(', ', array_map(static fn($v) => (string)$v, $value));
@@ -155,6 +156,7 @@ foreach ($fields as $key => $value) {
         continue;
     }
     $label = ucwords(str_replace(['_', '-'], ' ', (string)$key));
+    $rowsText .= "{$label}: {$valueStr}\n";
     $rowsHtml .= '<tr>'
         . '<td style="padding:10px 14px;border:1px solid #e2e8f0;background:#f8fafc;font-weight:600;color:#1e293b;width:34%;vertical-align:top;">'
         . htmlspecialchars($label, ENT_QUOTES, 'UTF-8')
@@ -172,6 +174,11 @@ if ($rowsHtml === '') {
 }
 
 $subject = 'COTR-GO | ' . $formType . ' Submission from ' . $submitterName;
+$plainBody = $subject . "\n"
+    . 'Submitted via cotrglobalseminary.org on ' . date('Y-m-d H:i:s T') . "\n"
+    . str_repeat('-', 50) . "\n"
+    . $rowsText;
+
 $htmlBody = '<!DOCTYPE html><html><body style="font-family:Arial,Helvetica,sans-serif;background:#f1f5f9;padding:24px;">'
     . '<div style="max-width:720px;margin:0 auto;background:#ffffff;border-radius:8px;overflow:hidden;border:1px solid #e2e8f0;">'
     . '<div style="background:#0f172a;color:#ffffff;padding:18px 24px;">'
@@ -185,6 +192,7 @@ $htmlBody = '<!DOCTYPE html><html><body style="font-family:Arial,Helvetica,sans-
 
 // Build MIME message
 $boundaryMixed = '==MIXED_' . bin2hex(random_bytes(12));
+$boundaryAlt = '==ALT_' . bin2hex(random_bytes(12));
 $headers = [
     'Date: ' . date('r'),
     'Message-ID: <' . bin2hex(random_bytes(12)) . '@cotrglobalseminary.org>',
@@ -197,17 +205,25 @@ if ($replyEmail !== '') {
     $headers[] = 'Reply-To: ' . $replyEmail;
 }
 
+$altBody = "--{$boundaryAlt}\r\n"
+    . "Content-Type: text/plain; charset=UTF-8\r\n"
+    . "Content-Transfer-Encoding: quoted-printable\r\n\r\n"
+    . quoted_printable_encode($plainBody) . "\r\n\r\n"
+    . "--{$boundaryAlt}\r\n"
+    . "Content-Type: text/html; charset=UTF-8\r\n"
+    . "Content-Transfer-Encoding: quoted-printable\r\n\r\n"
+    . quoted_printable_encode($htmlBody) . "\r\n\r\n"
+    . "--{$boundaryAlt}--\r\n";
+
 if (empty($attachments)) {
-    $headers[] = 'Content-Type: text/html; charset=UTF-8';
-    $headers[] = 'Content-Transfer-Encoding: base64';
-    $body = chunk_split(base64_encode($htmlBody));
+    $headers[] = 'Content-Type: multipart/alternative; boundary="' . $boundaryAlt . '"';
+    $body = $altBody;
 } else {
     $headers[] = 'Content-Type: multipart/mixed; boundary="' . $boundaryMixed . '"';
     $parts = [];
     $parts[] = "--{$boundaryMixed}\r\n"
-        . "Content-Type: text/html; charset=UTF-8\r\n"
-        . "Content-Transfer-Encoding: base64\r\n\r\n"
-        . chunk_split(base64_encode($htmlBody));
+        . 'Content-Type: multipart/alternative; boundary="' . $boundaryAlt . "\"\r\n\r\n"
+        . $altBody;
 
     foreach ($attachments as $att) {
         $safeName = str_replace(['"', "\r", "\n"], '', $att['name']);
@@ -240,8 +256,11 @@ try {
 
 function encodeHeader(string $text): string
 {
-    $clean = str_replace(["\r", "\n"], ' ', $text);
-    return '=?UTF-8?B?' . base64_encode($clean) . '?=';
+    $clean = trim(str_replace(["\r", "\n"], ' ', $text));
+    if (preg_match('/[^\x20-\x7E]/', $clean)) {
+        return '=?UTF-8?B?' . base64_encode($clean) . '?=';
+    }
+    return $clean;
 }
 
 function sendSmtpMail(array $config, string $rawMessage): void
