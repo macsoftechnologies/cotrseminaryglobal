@@ -20,7 +20,9 @@ export default function useFormSubmit() {
     try {
       const result = await submitFormPayload(form);
       setFeedback(result);
-      form.reset();
+      if (result.type === 'success') {
+        form.reset();
+      }
     } finally {
       setIsSubmitting(false);
     }

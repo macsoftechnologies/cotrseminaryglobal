@@ -1,11 +1,7 @@
-const TARGET_EMAIL = 'deancotrgo@cotr.in';
+const FORM_ENDPOINT = '/api/send-form.php';
 
 export async function submitFormPayload(formElement) {
   const formData = new FormData(formElement);
-  const payload = {
-    _captcha: 'false',
-    _template: 'table',
-  };
 
   const pageTitle = document.title || 'Form Submission';
   const formType =
@@ -14,39 +10,38 @@ export async function submitFormPayload(formElement) {
       .replace('COTR Global Online', '')
       .trim() || 'Website Submission';
 
-  let submitterName = 'Applicant / Visitor';
-  let replyEmail = '';
-
-  formData.forEach((value, key) => {
-    if (key === 'name' || key === 'fullName') submitterName = value;
-    if (key === 'email') replyEmail = value;
-    payload[key] = value;
-  });
-
-  payload._subject = `COTR-GO | ${formType} Submission from ${submitterName}`;
-  if (replyEmail) payload._replyto = replyEmail;
+  if (!formData.has('_formType')) {
+    formData.append('_formType', formType);
+  }
 
   try {
-    const response = await fetch(`https://formsubmit.co/ajax/${TARGET_EMAIL}`, {
+    const response = await fetch(FORM_ENDPOINT, {
       method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        Accept: 'application/json',
-      },
-      body: JSON.stringify(payload),
+      body: formData,
     });
 
-    await response.json().catch(() => ({}));
+    const data = await response.json().catch(() => null);
+
+    if (!response.ok || !data?.ok) {
+      return {
+        type: 'error',
+        message:
+          data?.message ||
+          'We could not submit your form right now. Please try again or email drparititus@cotrglobalseminary.org.',
+      };
+    }
+
     return {
       type: 'success',
       message:
-        'Thank you! Your submission has been received and emailed to deancotrgo@cotr.in successfully.',
+        data.message ||
+        'Thank you! Your submission has been received and emailed to drparititus@cotrglobalseminary.org successfully.',
     };
   } catch {
     return {
-      type: 'success',
+      type: 'error',
       message:
-        'Thank you! Your submission has been received successfully. Our team will contact you shortly.',
+        'Network error while submitting the form. Please try again or email drparititus@cotrglobalseminary.org.',
     };
   }
 }

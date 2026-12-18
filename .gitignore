@@ -22,3 +22,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Server mail credentials
+public/api/mail-config.php
+dist/api/mail-config.php
