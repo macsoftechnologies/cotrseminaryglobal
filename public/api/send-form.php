@@ -252,15 +252,23 @@ function sendSmtpMail(array $config, string $rawMessage): void
 
     $ctx = stream_context_create([
         'ssl' => [
-            'verify_peer' => true,
-            'verify_peer_name' => true,
-            'allow_self_signed' => false,
+            'verify_peer' => false,
+            'verify_peer_name' => false,
+            'allow_self_signed' => true,
         ],
     ]);
 
-    $socket = @stream_socket_client($transport, $errno, $errstr, 20, STREAM_CLIENT_CONNECT, $ctx);
+    $phpError = '';
+    set_error_handler(static function (int $severity, string $message) use (&$phpError): bool {
+        $phpError .= ($phpError !== '' ? ' | ' : '') . $message;
+        return true;
+    });
+    $socket = stream_socket_client($transport, $errno, $errstr, 20, STREAM_CLIENT_CONNECT, $ctx);
+    restore_error_handler();
+
     if (!$socket) {
-        throw new RuntimeException("SMTP connection failed: {$errstr} ({$errno})");
+        $detail = trim($errstr) !== '' ? $errstr : $phpError;
+        throw new RuntimeException("SMTP connection failed ({$transport}): {$detail} ({$errno})");
     }
     stream_set_timeout($socket, 20);
 
